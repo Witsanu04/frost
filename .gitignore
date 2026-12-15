@@ -1,0 +1,8 @@
+# Build output and local work files
+work/
+outputs/KINGFROST_license.txt
+outputs/KINGFROST_Friend_Test/
+outputs/KINGFROST_UI_Update.zip
+outputs/__pycache__/
+__pycache__/
+*.py[cod]
